@@ -1,0 +1,112 @@
+{
+  "home": {
+    "eyebrow": "YOUR LOCAL TECHNOLOGY PARTNER",
+    "heading": "Better technology.",
+    "heading_second": "Stronger",
+    "highlight": "business.",
+    "description": "Computer repairs, equipment, networks and digital solutions for your business, school or home.",
+    "image": "assets/img/home-namibia.webp",
+    "image_alt": "AI-generated illustration of an IT technician with a laptop and desktop in a Windhoek-inspired office",
+    "button": "Let’s find your solution"
+  },
+  "about": {
+    "title": "Practical IT. Professional support.",
+    "description": "Total Squad Computer Services CC helps Namibian businesses, schools and individuals with computer repairs, equipment, networking and digital solutions."
+  },
+  "services": {
+    "title": "IT that works for you.",
+    "intro": "From everyday fixes to new possibilities. Explore the ways we can help.",
+    "items": [
+      {
+        "title": "Computer repair & maintenance",
+        "description": "Diagnostics, troubleshooting, upgrades and screen replacement.",
+        "icon": "pc-display",
+        "image": ""
+      },
+      {
+        "title": "Software & Microsoft 365",
+        "description": "Software installation, configuration, Microsoft 365 and cloud support.",
+        "icon": "microsoft",
+        "image": ""
+      },
+      {
+        "title": "Networks & connectivity",
+        "description": "Network installation, configuration and connectivity troubleshooting.",
+        "icon": "router",
+        "image": ""
+      },
+      {
+        "title": "Computers, printers & accessories",
+        "description": "Supply and delivery of computers, printers, peripherals and accessories.",
+        "icon": "printer",
+        "image": ""
+      },
+      {
+        "title": "School computer laboratories",
+        "description": "Lab setup, workstation configuration, software and connectivity support.",
+        "icon": "building",
+        "image": ""
+      },
+      {
+        "title": "Web design & hosting",
+        "description": "Website design and hosting support for a professional online presence.",
+        "icon": "globe2",
+        "image": ""
+      },
+      {
+        "title": "Data protection & recovery",
+        "description": "Backup, data recovery and practical cybersecurity support.",
+        "icon": "shield-check",
+        "image": ""
+      },
+      {
+        "title": "IT consulting & support",
+        "description": "IT advice and support arrangements suited to your requirements.",
+        "icon": "headset",
+        "image": ""
+      }
+    ]
+  },
+  "shop": {
+    "title": "The right technology for the job.",
+    "intro": "Request a quotation. Prices and availability confirmed on enquiry.",
+    "items": [
+      {
+        "title": "Laptops & desktops",
+        "description": "Computers for your office, school or home. Let us help you find a suitable specification.",
+        "category": "computers",
+        "icon": "laptop",
+        "image": "",
+        "price": ""
+      },
+      {
+        "title": "Printers & peripherals",
+        "description": "Equip your workspace with printing solutions and peripherals for everyday productivity.",
+        "category": "printing",
+        "icon": "printer",
+        "image": "",
+        "price": ""
+      },
+      {
+        "title": "Accessories & networking",
+        "description": "Connect and complete your setup with networking equipment and computer accessories.",
+        "category": "accessories",
+        "icon": "router",
+        "image": "",
+        "price": ""
+      }
+    ]
+  },
+  "contact": {
+    "title": "How can we help?",
+    "intro": "Talk to us about a repair, equipment supply, or your next IT project.",
+    "phone": "+264 81 453 9798",
+    "email": "info@totalsquads.com",
+    "whatsapp": "264814539798"
+  },
+  "branding": {
+    "title": "Total Squad Computer Services | IT Solutions in Namibia",
+    "description": "Computer repairs, IT support, equipment supply, networks, Microsoft 365 and web design in Windhoek, Namibia. Get a quotation from Total Squad.",
+    "logo": "assets/img/logo.png"
+  }
+}

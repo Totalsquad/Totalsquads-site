@@ -1,0 +1,154 @@
+media:
+  input: assets/img
+  output: assets/img
+  categories:
+  - image
+content:
+- name: website
+  label: Total Squad website
+  type: file
+  path: content/site.json
+  format: json
+  fields:
+  - name: branding
+    label: Branding
+    type: object
+    fields:
+    - name: title
+      label: Browser title
+      type: string
+    - name: description
+      label: Search description
+      type: text
+    - name: logo
+      label: Logo
+      type: image
+  - name: home
+    label: Home
+    type: object
+    fields:
+    - name: eyebrow
+      label: Small heading
+      type: string
+    - name: heading
+      label: Heading line 1
+      type: string
+    - name: heading_second
+      label: Heading line 2
+      type: string
+    - name: highlight
+      label: Highlighted word
+      type: string
+    - name: description
+      label: Description
+      type: text
+    - name: image
+      label: Image
+      type: image
+    - name: image_alt
+      label: Image description
+      type: string
+    - name: button
+      label: Button text
+      type: string
+  - name: about
+    label: About
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: description
+      label: Description
+      type: text
+  - name: services
+    label: Services
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: intro
+      label: Intro
+      type: text
+    - name: items
+      label: Services
+      type: object
+      list:
+        collapsible:
+          summary: '{title}'
+          collapsed: true
+      fields:
+      - &id001
+        name: title
+        label: Title
+        type: string
+        required: true
+      - &id002
+        name: description
+        label: Description
+        type: text
+      - &id003
+        name: icon
+        label: Icon
+        type: string
+        description: Bootstrap icon name, for example laptop or router.
+      - &id004
+        name: image
+        label: Image
+        type: image
+  - name: shop
+    label: Shop
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: intro
+      label: Intro
+      type: text
+    - name: items
+      label: Shop items
+      type: object
+      list:
+        collapsible:
+          summary: '{title}'
+          collapsed: true
+      fields:
+      - *id001
+      - *id002
+      - *id003
+      - *id004
+      - name: category
+        label: Category
+        type: select
+        options:
+          values:
+          - computers
+          - printing
+          - accessories
+      - name: price
+        label: Price
+        type: string
+        description: Optional display price, e.g. N$ 1,500.
+  - name: contact
+    label: Contact
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: intro
+      label: Intro
+      type: text
+    - name: phone
+      label: Phone
+      type: string
+    - name: email
+      label: Email
+      type: string
+    - name: whatsapp
+      label: Whatsapp
+      type: string
+      description: Country code and digits only, e.g. 264814539798. Form delivery
+        address stays configured separately.
