@@ -11,11 +11,11 @@
   },
   "about": {
     "title": "Practical IT. Professional support.",
-    "description": "Total Squad Computer Services CC helps Namibian businesses, schools and individuals with computer repairs, equipment, networking and digital solutions."
+    "description": "Computer repairs, equipment, networking, and digital solutions for your business, school, or home."
   },
   "services": {
     "title": "IT that works for you.",
-    "intro": "From everyday fixes to new possibilities. Explore the ways we can help.",
+    "intro": "From everyday repairs to new possibilities, discover how we can help.",
     "items": [
       {
         "title": "Computer repair & maintenance",
@@ -69,7 +69,7 @@
   },
   "shop": {
     "title": "The right technology for the job.",
-    "intro": "Request a quotation. Prices and availability confirmed on enquiry.",
+    "intro": "Contact us for a quote. Pricing and availability are confirmed upon enquiry.",
     "items": [
       {
         "title": "Laptops & desktops",
