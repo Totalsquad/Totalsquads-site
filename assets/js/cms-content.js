@@ -31,11 +31,8 @@
       document.querySelectorAll('.brand img,.footer-top img').forEach(e => setImage(e, branding.logo));
     }
     if (home) {
-      const heading = document.querySelector('#home h1');
-      if (heading) { heading.replaceChildren(document.createTextNode(home.heading || ''), el('br'), document.createTextNode((home.heading_second || '') + ' '), el('em', '', home.highlight || '')); }
-      const eyebrow = document.querySelector('#home .eyebrow'); if (eyebrow && typeof home.eyebrow === 'string') eyebrow.replaceChildren(el('span'), document.createTextNode(home.eyebrow));
-      text('#home p', home.description); setImage(document.querySelector('.home-photo'), home.image, home.image_alt);
-      const button = document.querySelector('.hero-actions .button'); if (button && typeof home.button === 'string') button.replaceChildren(document.createTextNode(home.button + ' '), icon('arrow-up-right'));
+      text('#home h1', home.heading);
+      setImage(document.querySelector('.home-photo'), home.image, home.image_alt);
     }
     if (about) { text('#about h2', about.title); text('#about p', about.description); }
     if (services) {
