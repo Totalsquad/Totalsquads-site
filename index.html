@@ -26,7 +26,15 @@
 #home::after { z-index: 2; }
 #home > .container { position: relative; }
 #home .home-hero-copy { max-width: 490px; }
-#home p { margin-bottom: 0; color: #e3eef4; }
+#home .home-hero-copy h1 { margin-bottom: 6px; }
+#home .home-hero-tagline {
+  display: block;
+  color: var(--yellow);
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -.025em;
+}
 @media (max-width: 767px) {
   #home.hero { align-items: flex-end; min-height: 460px; padding: 32px 0; }
   #home .home-photo { object-position: 68% top; }
@@ -41,6 +49,7 @@
   <div class="container">
     <div class="home-hero-copy">
       <h1>Better technology.</h1>
+      <strong class="home-hero-tagline">Stronger Business</strong>
     </div>
   </div>
 </section>
