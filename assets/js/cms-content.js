@@ -14,7 +14,7 @@
   function icon(value) { return el('i', 'bi bi-' + (/^[a-z0-9-]+$/.test(value || '') ? value : 'pc-display')); }
   function itemImage(item) { const src = imageURL(item.image); if (!src) return null; const e = el('img', 'cms-item-image'); e.src = src; e.alt = item.title || ''; e.loading = 'lazy'; return e; }
   function enquiry(a, service, equipment) {
-    a.href = '#contact';
+    a.href = document.querySelector('#contact') ? '#contact' : 'contact.html';
     a.addEventListener('click', () => {
       const select = document.querySelector('#service');
       if (select) select.value = equipment ? 'Equipment quotation' : service;
@@ -26,8 +26,8 @@
     if (!data || typeof data !== 'object') return;
     const {home, about, services, shop, contact, branding} = data;
     if (branding) {
-      if (typeof branding.title === 'string') document.title = branding.title;
-      const meta = document.querySelector('meta[name="description"]'); if (meta && typeof branding.description === 'string') meta.content = branding.description;
+      // Keep page-specific SEO titles in HTML.
+      const meta = document.querySelector('meta[name="description"]'); // Keep page-specific SEO descriptions in HTML.
       document.querySelectorAll('.brand img,.footer-top img').forEach(e => setImage(e, branding.logo));
     }
     if (home) {
